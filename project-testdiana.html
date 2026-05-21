@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TestDiana Platform | Tyrese Talia</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Ambient Background Elements -->
+  <div class="ambient-bg">
+    <div class="orb orb-1" data-parallax="true" data-parallax-speed="0.02"></div>
+    <div class="orb orb-2" data-parallax="true" data-parallax-speed="-0.03"></div>
+    <div class="orb orb-3" data-parallax="true" data-parallax-speed="0.04"></div>
+  </div>
+
+  <div class="container">
+    <header class="header-section" style="min-height: auto; padding: 3rem 0;">
+      <a href="projects.html" class="back-link slide-up-fade" data-delay="50">
+        <i class="fa-solid fa-arrow-left"></i> Back to Projects
+      </a>
+      <h1 class="header-title slide-up-fade" data-delay="100" style="font-size: 3.5rem; margin-top: 1rem;">BeautyNails
+        Diana</h1>
+
+      <div class="project-systems slide-up-fade" data-delay="150" style="margin-top: 1rem; margin-bottom: 2rem;">
+        <span class="system-tag"><i class="fa-solid fa-layer-group"></i> Fullstack</span>
+        <span class="system-tag"><i class="fa-solid fa-database"></i> Database</span>
+        <span class="system-tag"><i class="fa-solid fa-lock"></i> Authentication</span>
+        <span class="system-tag"><i class="fa-solid fa-users-gear"></i> Admin System</span>
+      </div>
+
+      <p class="header-intro slide-up-fade" data-delay="200" style="max-width: 800px;">
+        <strong>The Challenge:</strong> For this project, the client requested a unique and challenging full-stack
+        website.
+
+        The platform features a booking system seamlessly linked to the services section, allowing clients to easily
+        select and reserve appointments. A portfolio section showcases her work, while a live review page displays
+        filtered feedback to maintain quality.
+
+        An advanced admin panel provides full control over bookings, reviews, and content. New content appears as news
+        on the homepage for two days before automatically moving to the portfolio.
+
+        The booking system also includes a deposit feature integrated with Payconiq for secure payments.
+      </p>
+
+      <div class="glass-panel slide-up-fade" data-delay="250"
+        style="margin-top: 2rem; padding: 1.5rem 2rem; border-left: 4px solid var(--accent-blue);">
+        <h4 style="font-size: 1.2rem; color: #fff; margin-bottom: 0.5rem;"><i class="fa-solid fa-bolt"
+            style="color: var(--accent-blue);"></i> Impact</h4>
+        <p style="color: var(--text-secondary); margin: 0;">
+          This platform significantly improved administrative workflows, automating user enrollment and schedule
+          tracking. It reduced manual data entry time by over 40% and provided teachers with an easy-to-use centralized
+          dashboard.
+        </p>
+      </div>
+    </header>
+
+    <section class="section-wrapper" style="padding-top: 1rem;">
+      <h2 class="section-title slide-up-fade" data-delay="300">Project Demo & Gallery</h2>
+
+      <!-- Live Video Demo -->
+      <div class="video-container slide-up-fade" data-delay="350"
+        style="margin-bottom: 3rem; border-radius: var(--border-radius); overflow: hidden; border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow); background: #000;">
+        <video controls style="width: 100%; max-height: 700px; display: block;" preload="metadata">
+          <source src="assets/projects/testdiana/beautynailsdiana.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="gallery-grid slide-up-fade" data-delay="400">
+
+        <div class="gallery-item glass-panel"
+          onclick="openModal('assets/projects/testdiana/booking.png', 'Booking View')">
+          <img src="assets/projects/testdiana/booking.png" alt="Booking" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel"
+          onclick="openModal('assets/projects/testdiana/booking2.png', 'Dashboard View')">
+          <img src="assets/projects/testdiana/booking2.png" alt="Dashboard" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/testdiana/admin.png', 'Admin View')">
+          <img src="assets/projects/testdiana/admin.png" alt="Admin" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel"
+          onclick="openModal('assets/projects/testdiana/adminreview.png', 'adminreview')">
+          <img src="assets/projects/testdiana/adminreview.png" alt="adminreview" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel"
+          onclick="openModal('assets/projects/testdiana/adminport.png', 'adminport')">
+          <img src="assets/projects/testdiana/adminport.png" alt="adminport" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel"
+          onclick="openModal('assets/projects/testdiana/adminpost.png', 'adminpost')">
+          <img src="assets/projects/testdiana/adminpost.png" alt="adminpost" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Modal for High Quality View -->
+    <div id="certModal" class="modal-overlay">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span>
+        <h3 id="modalTitle" class="modal-title">Project Screenshot</h3>
+        <div class="modal-image-wrapper">
+          <img id="modalImage" src="" alt="Full Screenshot">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

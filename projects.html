@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Tyrese Talia</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Ambient Background Elements -->
+  <div class="ambient-bg">
+    <div class="orb orb-1" data-parallax="true" data-parallax-speed="0.02"></div>
+    <div class="orb orb-2" data-parallax="true" data-parallax-speed="-0.03"></div>
+    <div class="orb orb-3" data-parallax="true" data-parallax-speed="0.04"></div>
+  </div>
+
+  <div class="container">
+    <header class="header-section" style="min-height: auto; padding: 3rem 0;">
+      <a href="index.html" class="back-link slide-up-fade" data-delay="50">
+        <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+      </a>
+      <h1 class="header-title slide-up-fade" data-delay="100" style="font-size: 4rem; margin-top: 1rem;">My Projects
+      </h1>
+      <p class="header-intro slide-up-fade" data-delay="200" style="max-width: 800px;">
+        A showcase of my recent work, ranging from full-stack web applications to automated scripts and IT support
+        systems.
+      </p>
+    </header>
+
+    <section class="section-wrapper" style="padding-top: 1rem;">
+      <!-- Filter Bar -->
+      <div class="filter-container slide-up-fade" data-delay="300">
+        <button class="filter-btn active" data-filter="web-dev">Web Development</button>
+        <button class="filter-btn" data-filter="scripts">Script Coding</button>
+        <button class="filter-btn" data-filter="it-support">IT Support System</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid slide-up-fade" data-delay="400">
+
+        <!-- Web Development Projects -->
+        <div class="project-card glass-panel filter-item web-dev"
+          onclick="window.location.href='project-testdiana.html'" style="cursor: pointer;">
+          <div class="project-content">
+            <h3 class="project-title">BeautyNails Diana</h3>
+            <div class="project-divider"></div>
+
+            <div class="project-previews">
+              <img src="assets/projects/testdiana/front.png" alt="Preview 1">
+
+            </div>
+
+            <p class="project-desc">
+              A robust web application designed for seamless educational management. It provides an intuitive interface
+              for managing users, courses, and schedules efficiently.
+            </p>
+            <div class="project-systems">
+              <span class="system-tag"><i class="fa-solid fa-layer-group"></i> Fullstack</span>
+              <span class="system-tag"><i class="fa-solid fa-database"></i> Database</span>
+              <span class="system-tag"><i class="fa-solid fa-lock"></i> Authentication</span>
+              <span class="system-tag"><i class="fa-solid fa-users-gear"></i> Admin System</span>
+            </div>
+            <div class="project-actions">
+              <button class="card-btn video-btn"
+                onclick="event.stopPropagation(); openVideoModal('assets/projects/testdiana/beautynailsdiana.mp4', 'BeautyNails Diana Demo')">
+                <i class="fa-solid fa-play"></i> Watch Video
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel filter-item web-dev" onclick="window.location.href='project-lakisha.html'"
+          style="cursor: pointer;">
+          <div class="project-content">
+            <h3 class="project-title">Hevanly's Beauty bar</h3>
+            <div class="project-divider"></div>
+
+            <div class="project-previews">
+              <img src="assets/projects/lakisha/home.png" alt="Preview 1">
+              <img src="assets/projects/lakisha/dashboard.png" alt="Preview 2">
+              <img src="assets/projects/lakisha/booking.png" alt="Preview 3">
+            </div>
+
+            <p class="project-desc">
+              A premium booking and management system tailored for a beauty salon. Features include real-time
+              availability, appointment scheduling, and automated confirmation notifications.
+            </p>
+            <div class="project-systems">
+              <span class="system-tag"><i class="fa-solid fa-layer-group"></i> Fullstack</span>
+              <span class="system-tag"><i class="fa-solid fa-calendar-check"></i> Booking System</span>
+              <span class="system-tag"><i class="fa-solid fa-database"></i> Database</span>
+            </div>
+            <div class="project-actions">
+              <button class="card-btn video-btn"
+                onclick="event.stopPropagation(); openVideoModal('assets/projects/lakisha/hevanlys.mp4', 'Hevanly\'s Beauty bar Demo')">
+                <i class="fa-solid fa-play"></i> Watch Video
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel filter-item web-dev"
+          onclick="window.location.href='project-snackpoint.html'" style="cursor: pointer;">
+          <div class="project-content">
+            <h3 class="project-title">SnackPoint</h3>
+            <div class="project-divider"></div>
+            <p class="project-desc">
+              A dynamic digital kiosk application built for streamlined food ordering. It offers a smooth, interactive
+              UI for customers to browse the menu and customize their orders.
+            </p>
+            <div class="project-systems">
+              <span class="system-tag"><i class="fa-solid fa-desktop"></i> Frontend</span>
+              <span class="system-tag"><i class="fa-solid fa-cart-shopping"></i> E-Commerce</span>
+              <span class="system-tag"><i class="fa-solid fa-mobile-screen-button"></i> Responsive UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Empty States -->
+        <div class="empty-state filter-item scripts" style="display: none;">
+          <div class="empty-content">
+            <i class="fa-solid fa-code empty-icon"></i>
+            <h4>Projects coming soon</h4>
+            <p>I'm currently working on some exciting new scripts. Check back later!</p>
+          </div>
+        </div>
+
+        <div class="empty-state filter-item it-support" style="display: none;">
+          <div class="empty-content">
+            <i class="fa-solid fa-network-wired empty-icon"></i>
+            <h4>Projects coming soon</h4>
+            <p>I'm currently documenting my IT support systems and infrastructure setups. Check back later!</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal-overlay">
+      <div class="modal-content"
+        style="max-width: 1000px; padding: 0; overflow: hidden; background: #000; border: 1px solid var(--accent-blue);">
+        <span class="modal-close" onclick="closeVideoModal()"
+          style="top: 1rem; right: 1rem; z-index: 20; text-shadow: 0 0 10px rgba(0,0,0,0.8);"><i
+            class="fa-solid fa-xmark"></i></span>
+        <div class="video-wrapper" style="width: 100%; aspect-ratio: 16/9; position: relative;">
+          <video id="modalVideo" controls style="width: 100%; height: 100%; object-fit: contain; display: block;">
+            <source src="" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

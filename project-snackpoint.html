@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnackPoint Kiosk | Tyrese Talia</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Background Elements -->
+  <div class="ambient-bg">
+    <div class="orb orb-1" data-parallax="true" data-parallax-speed="0.02"></div>
+    <div class="orb orb-2" data-parallax="true" data-parallax-speed="-0.03"></div>
+    <div class="orb orb-3" data-parallax="true" data-parallax-speed="0.04"></div>
+  </div>
+
+  <div class="container">
+    <header class="header-section" style="min-height: auto; padding: 3rem 0;">
+      <a href="projects.html" class="back-link slide-up-fade" data-delay="50">
+        <i class="fa-solid fa-arrow-left"></i> Back to Projects
+      </a>
+      <h1 class="header-title slide-up-fade" data-delay="100" style="font-size: 3.5rem; margin-top: 1rem;">SnackPoint Kiosk</h1>
+      
+      <div class="project-systems slide-up-fade" data-delay="150" style="margin-top: 1rem; margin-bottom: 2rem;">
+        <span class="system-tag"><i class="fa-solid fa-desktop"></i> Frontend</span>
+        <span class="system-tag"><i class="fa-solid fa-cart-shopping"></i> E-Commerce</span>
+        <span class="system-tag"><i class="fa-solid fa-mobile-screen-button"></i> Responsive UI</span>
+      </div>
+
+      <p class="header-intro slide-up-fade" data-delay="200" style="max-width: 800px;">
+        <strong>The Challenge:</strong> The client needed a dynamic digital kiosk application built for streamlined food ordering. It required a smooth, interactive UI for customers to easily browse the menu, customize items, and finalize their orders securely.
+      </p>
+      
+      <div class="glass-panel slide-up-fade" data-delay="250" style="margin-top: 2rem; padding: 1.5rem 2rem; border-left: 4px solid var(--accent-blue);">
+        <h4 style="font-size: 1.2rem; color: #fff; margin-bottom: 0.5rem;"><i class="fa-solid fa-bolt" style="color: var(--accent-blue);"></i> Impact</h4>
+        <p style="color: var(--text-secondary); margin: 0;">
+          The intuitive interface dramatically reduced queue times during peak hours and increased average order value by seamlessly integrating upsell prompts. Customers found the customization options significantly easier to navigate.
+        </p>
+      </div>
+    </header>
+
+    <section class="section-wrapper" style="padding-top: 1rem;">
+      <h2 class="section-title slide-up-fade" data-delay="300">Project Gallery</h2>
+      
+      <div class="gallery-grid slide-up-fade" data-delay="400">
+        
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/snackpoint/home.png', 'Home View')">
+          <img src="assets/projects/snackpoint/home.png" alt="Home" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/snackpoint/dashboard.png', 'Dashboard View')">
+          <img src="assets/projects/snackpoint/dashboard.png" alt="Dashboard" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/snackpoint/menu.png', 'Menu View')">
+          <img src="assets/projects/snackpoint/menu.png" alt="Menu" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/snackpoint/booking.png', 'Ordering View')">
+          <img src="assets/projects/snackpoint/booking.png" alt="Ordering" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/snackpoint/admin.png', 'Admin View')">
+          <img src="assets/projects/snackpoint/admin.png" alt="Admin" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <div class="gallery-item glass-panel" onclick="openModal('assets/projects/snackpoint/services.png', 'Services View')">
+          <img src="assets/projects/snackpoint/services.png" alt="Services" class="gallery-image">
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Modal for High Quality View -->
+    <div id="certModal" class="modal-overlay">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span>
+        <h3 id="modalTitle" class="modal-title">Project Screenshot</h3>
+        <div class="modal-image-wrapper">
+          <img id="modalImage" src="" alt="Full Screenshot">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

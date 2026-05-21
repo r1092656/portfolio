@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications | Tyrese Talia</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Background Elements -->
+  <div class="ambient-bg">
+    <div class="orb orb-1" data-parallax="true" data-parallax-speed="0.02"></div>
+    <div class="orb orb-2" data-parallax="true" data-parallax-speed="-0.03"></div>
+    <div class="orb orb-3" data-parallax="true" data-parallax-speed="0.04"></div>
+  </div>
+
+  <div class="container">
+    <header class="header-section" style="min-height: auto; padding: 3rem 0;">
+      <a href="index.html" class="back-link slide-up-fade" data-delay="50">
+        <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+      </a>
+      <h1 class="header-title slide-up-fade" data-delay="100" style="font-size: 4rem; margin-top: 1rem;">My Certifications</h1>
+      <p class="header-intro slide-up-fade" data-delay="200" style="max-width: 800px;">
+        A showcase of my formal training and recognized achievements. Click on any certificate to view a high-quality preview.
+      </p>
+    </header>
+
+    <section class="section-wrapper" style="padding-top: 2rem;">
+      <div class="certs-grid">
+        
+        <!-- Python Certification -->
+        <div class="cert-card glass-panel fade-in" data-delay="300">
+          <div class="cert-image-container" onclick="openModal('assets/certs/python_cert.png', 'Python Essentials 1')">
+            <img src="assets/certs/python_cert.png" alt="Python Certification" class="cert-image">
+            <div class="cert-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="cert-content">
+            <h3 class="cert-title">Python Essentials 1</h3>
+            <div class="cert-divider"></div>
+            <p class="cert-desc">
+              <strong>Overview:</strong> An introductory certification covering basic Python concepts, syntax, and data structures.
+            </p>
+            <p class="cert-learned">
+              <strong>What I Learned:</strong> How to write functional Python scripts, work with variables, loops, conditionals, and standard library modules to solve problems programmatically.
+            </p>
+          </div>
+        </div>
+
+        <!-- Computer Certification -->
+        <div class="cert-card glass-panel fade-in" data-delay="400">
+          <div class="cert-image-container" onclick="openModal('assets/certs/computer_cert.png', 'Computer Components and Peripherals')">
+            <img src="assets/certs/computer_cert.png" alt="Computer Certification" class="cert-image">
+            <div class="cert-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="cert-content">
+            <h3 class="cert-title">Computer Components & Peripherals</h3>
+            <div class="cert-divider"></div>
+            <p class="cert-desc">
+              <strong>Overview:</strong> A comprehensive certification detailing hardware components, PC assembly, and peripheral devices.
+            </p>
+            <p class="cert-learned">
+              <strong>What I Learned:</strong> CPU architecture, motherboard layouts, memory types, and advanced troubleshooting for common IT hardware issues.
+            </p>
+          </div>
+        </div>
+
+        <!-- HTML Certification -->
+        <div class="cert-card glass-panel fade-in" data-delay="500">
+          <div class="cert-image-container" onclick="openModal('assets/certs/html_cert.png', 'HTML Essentials')">
+            <img src="assets/certs/html_cert.png" alt="HTML Certification" class="cert-image">
+            <div class="cert-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="cert-content">
+            <h3 class="cert-title">HTML Essentials</h3>
+            <div class="cert-divider"></div>
+            <p class="cert-desc">
+              <strong>Overview:</strong> A foundational certification covering modern HTML5 web structure and semantics.
+            </p>
+            <p class="cert-learned">
+              <strong>What I Learned:</strong> How to build accessible, semantic web pages, structure digital content effectively, and implement best practices for modern web development.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Modal for High Quality View -->
+    <div id="certModal" class="modal-overlay">
+      <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span>
+        <h3 id="modalTitle" class="modal-title">Certification</h3>
+        <div class="modal-image-wrapper">
+          <img id="modalImage" src="" alt="Full Certification">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
